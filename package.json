@@ -1,0 +1,27 @@
+{
+  "name": "backend-gerado",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  },
+  "description": "\"# PBE1mariadb_consumo\"",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anaalvesss/PBE1mariadb_consumo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/anaalvesss/PBE1mariadb_consumo/issues"
+  },
+  "homepage": "https://github.com/anaalvesss/PBE1mariadb_consumo#readme"
+}

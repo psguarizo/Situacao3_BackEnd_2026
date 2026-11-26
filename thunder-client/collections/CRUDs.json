@@ -1,0 +1,153 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "CRUDs - Backend Gerado",
+  "dateExported": "2026-11-12T14:50:55.560Z",
+  "version": "1.1",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "req_1",
+      "colId": "crud_gerado",
+      "name": "usuario - Cadastrar",
+      "url": "http://localhost:3000/usuarios/cadastrar",
+      "method": "POST",
+      "sortNum": 1000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"id\": 1,\n  \"nome\": \"Exemplo\",\n  \"email\": \"Exemplo\",\n  \"senha\": \"Exemplo\"\n}"
+      }
+    },
+    {
+      "_id": "req_2",
+      "colId": "crud_gerado",
+      "name": "usuario - Listar",
+      "url": "http://localhost:3000/usuarios/listar",
+      "method": "GET",
+      "sortNum": 2000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req_3",
+      "colId": "crud_gerado",
+      "name": "usuario - Alterar",
+      "url": "http://localhost:3000/usuarios/alterar/1",
+      "method": "PUT",
+      "sortNum": 3000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"id\": 1,\n  \"nome\": \"Exemplo\",\n  \"email\": \"Exemplo\",\n  \"senha\": \"Exemplo\"\n}"
+      }
+    },
+    {
+      "_id": "req_4",
+      "colId": "crud_gerado",
+      "name": "usuario - Excluir",
+      "url": "http://localhost:3000/usuarios/excluir/1",
+      "method": "DELETE",
+      "sortNum": 4000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req_5",
+      "colId": "crud_gerado",
+      "name": "consumo - Cadastrar",
+      "url": "http://localhost:3000/consumos/cadastrar",
+      "method": "POST",
+      "sortNum": 5000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"id\": 1,\n  \"usuarioId\": 1,\n  \"local\": \"Exemplo\",\n  \"equipamento\": \"Exemplo\",\n  \"consumoKwh\": 10.5,\n  \"mesReferencia\": \"Exemplo\",\n  \"status\": \"Exemplo\"\n}"
+      }
+    },
+    {
+      "_id": "req_6",
+      "colId": "crud_gerado",
+      "name": "consumo - Listar",
+      "url": "http://localhost:3000/consumos/listar",
+      "method": "GET",
+      "sortNum": 6000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "req_7",
+      "colId": "crud_gerado",
+      "name": "consumo - Alterar",
+      "url": "http://localhost:3000/consumos/alterar/1",
+      "method": "PUT",
+      "sortNum": 7000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"id\": 1,\n  \"usuarioId\": 1,\n  \"local\": \"Exemplo\",\n  \"equipamento\": \"Exemplo\",\n  \"consumoKwh\": 10.5,\n  \"mesReferencia\": \"Exemplo\",\n  \"status\": \"Exemplo\"\n}"
+      }
+    },
+    {
+      "_id": "req_8",
+      "colId": "crud_gerado",
+      "name": "consumo - Excluir",
+      "url": "http://localhost:3000/consumos/excluir/1",
+      "method": "DELETE",
+      "sortNum": 8000,
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": []
+    }
+  ]
+}
